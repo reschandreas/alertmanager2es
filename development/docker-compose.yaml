@@ -22,7 +22,7 @@ services:
 
   # One-shot bootstrap: apply the index template once the cluster is up.
   es-init:
-    image: curlimages/curl:8.23.0
+    image: curlimages/curl:8.24.0
     container_name: es-init
     restart: "no"
     depends_on:
